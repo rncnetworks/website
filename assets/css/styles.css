@@ -296,6 +296,13 @@ main {
     color: var(--secondary-color);
 }
 
+.contato-right i {
+    font-size: 1.2rem;
+    vertical-align: middle;
+    margin-right: 6px;
+    color: var(--secondary-color);
+}
+
 .contato-right a {
     color: var(--primary-color);
     text-decoration: none;
